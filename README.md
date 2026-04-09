@@ -6,6 +6,8 @@ A lightweight Tampermonkey userscript that removes shopping sticker overlays and
 
 YouTube has been rolling out "sticker ads" on Shorts — tappable product overlays that sit on top of the video. This script automatically removes them as soon as they appear, along with other ad-related overlays.
 
+<img width="1390" height="1117" alt="未命名-1" src="https://github.com/user-attachments/assets/6fd5cb28-0f0f-47db-8969-a15fdcaa0f14" />
+
 **Blocked elements:**
 - Shopping product stickers (`.ytOverlayProductStickerHost`)
 - Product sticker view models (`yt-product-sticker-view-model`)
@@ -34,3 +36,4 @@ WTFPL
 ## Credits
 
 Originally written with [Claude](https://claude.ai) (Anthropic)
+
